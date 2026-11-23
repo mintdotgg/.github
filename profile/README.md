@@ -4,7 +4,7 @@ Create 3D assets with an AI agent.
 
 Mint generates 3D models, worlds, materials, asset packs, animations, and audio. Use it in the browser or connect Mint MCP to Codex, Claude, or Cursor.
 
-[Create with Mint](https://mint.gg) · [Install Mint MCP](https://mcp.mint.gg) · [Browse live 3D apps](https://play.mint.gg) · [Read the docs](https://mcp.mint.gg/docs)
+[Create with Mint](https://mint.gg) · [Connect Mint MCP](https://mint.gg/3d-mcp-server?ref=github-mint-profile) · [Play free 3D browser games](https://play.mint.gg/3d-browser-games?ref=github-mint-profile) · [Explore Three.js examples](https://play.mint.gg/threejs-examples?ref=github-mint-profile)
 
 ## Build with Mint
 
