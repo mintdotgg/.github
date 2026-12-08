@@ -2,9 +2,9 @@
 
 Create 3D assets with an AI agent.
 
-Mint generates 3D models, worlds, materials, asset packs, animations, and audio. Use it in the browser or connect Mint MCP to Codex, Claude, or Cursor.
+Mint generates 3D models from text or images (text to 3D, image to 3D), plus worlds, PBR materials, asset packs, animations and audio. Use it in the browser, through the REST API, or with Mint MCP in Claude, ChatGPT, Cursor or Codex.
 
-[Create with Mint](https://mint.gg) · [Connect Mint MCP](https://mint.gg/3d-mcp-server?ref=github-mint-profile) · [Play free 3D browser games](https://play.mint.gg/3d-browser-games?ref=github-mint-profile) · [Explore Three.js examples](https://play.mint.gg/threejs-examples?ref=github-mint-profile)
+[Create with Mint](https://mint.gg) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-mint-profile) · [Connect Mint MCP](https://mint.gg/3d-mcp-server?ref=github-mint-profile) · [Play free 3D browser games](https://play.mint.gg/3d-browser-games?ref=github-mint-profile) · [Explore Three.js examples](https://play.mint.gg/threejs-examples?ref=github-mint-profile)
 
 ## Build with Mint
 
@@ -17,11 +17,17 @@ npx skills add mintdotgg/mint-threejs-skills -a codex -g -y
 
 Mint MCP creates and prepares the assets. Mint Three.js Skills covers app architecture, asset integration, interaction, debugging, and release checks.
 
+## Generate 3D with the API
+
+Mint's REST API takes a text prompt or reference images and returns GLB files. Start with the [API quickstart](https://docs.mint.gg/developers/quickstart) and the [3D Model API reference](https://docs.mint.gg/developers/3d-models).
+
 ## Open source
 
 - [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills): Agent guidance for building Three.js apps and games with Mint MCP.
 - [Mint Playground](https://github.com/mintdotgg/mint-playground): Source code and live demos for 3D apps built with Mint.
 - [Mint Blender add-on](https://github.com/mintdotgg/mint-blender-addon): Browse and import your Mint assets inside Blender.
+- [Free 3D Models](https://github.com/mintdotgg/free-3d-models): Catalog of about 8,400 AI-generated CC0 GLB models with previews, triangle counts and direct download links.
+- [Mint API skill](https://github.com/mintdotgg/mint-api-skill): Agent skill for the Mint REST API. Generate GLB models from text or images.
 
 ## Get help
 
