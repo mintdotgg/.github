@@ -25,9 +25,13 @@ Setup guides for `https://mcp.mint.gg/mcp` (Streamable HTTP with OAuth): [Claude
 
 See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TRELLIS and Sloyd on inputs, formats, rigging, pricing and MCP support in [Best AI 3D model generators (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), read the [Meshy vs Tripo vs Rodin vs Hunyuan3D head-to-head](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d), or inspect four measured GLBs of the same subject in [Mint Modeler vs Meshy, Tripo and Rodin](https://mint.gg/compare/mint-vs-meshy-tripo-rodin).
 
+## Browser 3D Modeler & Free 3D Tools
+
+Create, inspect, repair, and convert 3D models directly in your browser with no desktop install: [Online 3D Modeler](https://mint.gg/online-3d-modeler) · [Free 3D Modeling Software](https://mint.gg/free-3d-modeling-software) · [Online CAD](https://mint.gg/online-cad) · [STL Editor](https://mint.gg/stl-editor) · [PNG to STL](https://mint.gg/png-to-stl) · [Online 3D Viewer](https://mint.gg/3d-viewer) · [3D File & Model Converter](https://mint.gg/3d-model-converter).
+
 ## Generate 3D with the API
 
-Mint's REST API takes a text prompt or reference images and returns GLB files. Start with the [API quickstart](https://docs.mint.gg/developers/quickstart) and the [3D Model API reference](https://docs.mint.gg/developers/3d-models).
+Mint's REST API takes a text prompt or reference images and returns GLB files. Start with the [Text to 3D API](https://mint.gg/text-to-3d-api), [Image to 3D API](https://mint.gg/image-to-3d-api), [API quickstart](https://docs.mint.gg/developers/quickstart), and [3D Model API reference](https://docs.mint.gg/developers/3d-models).
 
 Workflow guides for target pipelines: [3D printing with AI (GLB → STL)](https://docs.mint.gg/guides/3d-printing-with-ai) · [Unity 3D models](https://docs.mint.gg/guides/unity-3d-models) · [Roblox & UGC models](https://docs.mint.gg/guides/roblox-3d-models) · [Three.js 3D models](https://docs.mint.gg/guides/threejs-3d-models).
 
