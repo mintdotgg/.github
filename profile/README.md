@@ -17,6 +17,10 @@ npx skills add mintdotgg/mint-threejs-skills -a codex -g -y
 
 Mint MCP creates and prepares the assets. Mint Three.js Skills covers app architecture, asset integration, interaction, debugging, and release checks.
 
+### Connect Mint MCP by client
+
+Setup guides for `https://mcp.mint.gg/mcp` (Streamable HTTP with OAuth): [Claude](https://docs.mint.gg/integrations/claude) · [Claude Code](https://docs.mint.gg/integrations/claude-code) · [ChatGPT](https://docs.mint.gg/integrations/chatgpt) · [Codex](https://docs.mint.gg/integrations/codex) · [Cursor](https://docs.mint.gg/integrations/cursor) · [VS Code & Copilot](https://docs.mint.gg/integrations/vs-code) · [Gemini & Antigravity](https://docs.mint.gg/integrations/gemini) · [Perplexity](https://docs.mint.gg/integrations/perplexity) · [Kiro](https://docs.mint.gg/integrations/kiro) · [OpenCode](https://docs.mint.gg/integrations/opencode) · [Zed](https://docs.mint.gg/integrations/zed) · [Cline](https://docs.mint.gg/integrations/cline) · [Devin & Windsurf](https://docs.mint.gg/integrations/devin) · [Troubleshooting](https://docs.mint.gg/integrations/mcp-troubleshooting).
+
 ## Compare AI 3D model generators
 
 See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TRELLIS and Sloyd on inputs, formats, rigging, pricing and MCP support in [Best AI 3D model generators (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), or inspect four measured GLBs of the same subject in [Mint Modeler vs Meshy, Tripo and Rodin](https://mint.gg/compare/mint-vs-meshy-tripo-rodin).
