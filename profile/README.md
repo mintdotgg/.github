@@ -4,7 +4,7 @@ Create 3D assets with an AI agent.
 
 Mint generates 3D models from text or images (text to 3D, image to 3D), plus worlds, PBR materials, asset packs, animations and audio. Use it in the browser, through the REST API, or with Mint MCP in Claude, ChatGPT, Cursor or Codex.
 
-[Create with Mint](https://mint.gg) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-mint-profile) · [Connect Mint MCP](https://mint.gg/3d-mcp-server?ref=github-mint-profile) · [Play free 3D browser games](https://play.mint.gg/3d-browser-games?ref=github-mint-profile) · [Explore Three.js examples](https://play.mint.gg/threejs-examples?ref=github-mint-profile)
+[Create with Mint](https://mint.gg) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-mint-profile) · [Connect Mint MCP](https://mint.gg/3d-mcp-server?ref=github-mint-profile) · [Play free 3D browser games](https://play.mint.gg/3d-browser-games?ref=github-mint-profile) · [Explore Three.js examples](https://play.mint.gg/threejs-examples?ref=github-mint-profile) · [AI 3D model generators compared (Dec 2026)](https://mint.gg/best-ai-3d-model-generators)
 
 ## Build with Mint
 
@@ -16,6 +16,10 @@ npx skills add mintdotgg/mint-threejs-skills -a codex -g -y
 ```
 
 Mint MCP creates and prepares the assets. Mint Three.js Skills covers app architecture, asset integration, interaction, debugging, and release checks.
+
+## Compare AI 3D model generators
+
+See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TRELLIS and Sloyd on inputs, formats, rigging, pricing and MCP support in [Best AI 3D model generators (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), or inspect four measured GLBs of the same subject in [Mint Modeler vs Meshy, Tripo and Rodin](https://mint.gg/compare/mint-vs-meshy-tripo-rodin).
 
 ## Generate 3D with the API
 
