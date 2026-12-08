@@ -23,7 +23,7 @@ Setup guides for `https://mcp.mint.gg/mcp` (Streamable HTTP with OAuth): [Claude
 
 ## Compare AI 3D model generators
 
-See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TRELLIS and Sloyd on inputs, formats, rigging, pricing and MCP support in [Best AI 3D model generators (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), or inspect four measured GLBs of the same subject in [Mint Modeler vs Meshy, Tripo and Rodin](https://mint.gg/compare/mint-vs-meshy-tripo-rodin).
+See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TRELLIS and Sloyd on inputs, formats, rigging, pricing and MCP support in [Best AI 3D model generators (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), read the [Meshy vs Tripo vs Rodin vs Hunyuan3D head-to-head](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d), or inspect four measured GLBs of the same subject in [Mint Modeler vs Meshy, Tripo and Rodin](https://mint.gg/compare/mint-vs-meshy-tripo-rodin).
 
 ## Generate 3D with the API
 
