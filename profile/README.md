@@ -33,7 +33,7 @@ Create, inspect, repair, and convert 3D models directly in your browser with no 
 
 Mint's REST API takes a text prompt or reference images and returns GLB files. Start with the [Text to 3D API](https://mint.gg/text-to-3d-api), [Image to 3D API](https://mint.gg/image-to-3d-api), [API quickstart](https://docs.mint.gg/developers/quickstart), and [3D Model API reference](https://docs.mint.gg/developers/3d-models).
 
-Workflow guides for target pipelines: [3D printing with AI (GLB → STL)](https://docs.mint.gg/guides/3d-printing-with-ai) · [Unity 3D models](https://docs.mint.gg/guides/unity-3d-models) · [Roblox & UGC models](https://docs.mint.gg/guides/roblox-3d-models) · [Three.js 3D models](https://docs.mint.gg/guides/threejs-3d-models).
+Workflow guides for target pipelines: [3D printing with AI (GLB → STL)](https://docs.mint.gg/guides/3d-printing-with-ai) · [Unity](https://docs.mint.gg/guides/unity-3d-models) · [Unreal Engine](https://docs.mint.gg/guides/unreal-engine-3d-models) · [Godot 4](https://docs.mint.gg/guides/godot-3d-models) · [Roblox & UGC](https://docs.mint.gg/guides/roblox-3d-models) · [Blender](https://docs.mint.gg/guides/blender-3d-models) · [Three.js](https://docs.mint.gg/guides/threejs-3d-models) · [Apple AR & USDZ](https://docs.mint.gg/guides/ar-usdz-3d-models) · [Free CC0 3D models guide](https://docs.mint.gg/guides/free-cc0-3d-models).
 
 ## Open source
 
