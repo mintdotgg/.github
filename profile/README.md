@@ -29,6 +29,8 @@ See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TR
 
 Mint's REST API takes a text prompt or reference images and returns GLB files. Start with the [API quickstart](https://docs.mint.gg/developers/quickstart) and the [3D Model API reference](https://docs.mint.gg/developers/3d-models).
 
+Workflow guides for target pipelines: [3D printing with AI (GLB → STL)](https://docs.mint.gg/guides/3d-printing-with-ai) · [Unity 3D models](https://docs.mint.gg/guides/unity-3d-models) · [Roblox & UGC models](https://docs.mint.gg/guides/roblox-3d-models) · [Three.js 3D models](https://docs.mint.gg/guides/threejs-3d-models).
+
 ## Open source
 
 - [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills): Agent guidance for building Three.js apps and games with Mint MCP.
