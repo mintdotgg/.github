@@ -47,7 +47,7 @@ Workflow guides for target pipelines: [Pricing, Credits & Packs](https://docs.mi
 - [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills): Agent guidance for building Three.js apps and games with Mint MCP.
 - [Mint Playground](https://github.com/mintdotgg/mint-playground): Source code and live demos for 3D apps built with Mint.
 - [Mint Blender add-on](https://github.com/mintdotgg/mint-blender-addon): Browse and import your Mint assets inside Blender.
-- [Free 3D Models](https://github.com/mintdotgg/free-3d-models): Catalog of 8,500+ CC0 GLB 3D models and 1,700+ transparent 1200×1200 3D PNG cutouts with previews, triangle counts and direct download links.
+- [Free 3D Models](https://github.com/mintdotgg/free-3d-models): Catalog of 8,900+ CC0 3D models (direct GLB, FBX, OBJ+MTL, STL & USDZ downloads) and 5,999+ transparent 1200×1200 3D PNG cutouts with previews, triangle counts and direct download links — browse by [format](https://mint.gg/free-fbx-models), [Blender](https://mint.gg/free-3d-models-for-blender), [Unity](https://mint.gg/free-3d-models-for-unity), [Unreal](https://mint.gg/free-3d-models-for-unreal-engine), or [3D printing](https://mint.gg/free-stl-models).
 - [Mint API skill](https://github.com/mintdotgg/mint-api-skill): Agent skill for the Mint REST API. Generate GLB models from text or images.
 
 ## Get help
