@@ -27,7 +27,7 @@ See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TR
 
 ## Browser 3D Modeler & Free 3D Tools
 
-Create, inspect, repair, and convert 3D models directly in your browser with no desktop install: [Online 3D Modeler](https://mint.gg/online-3d-modeler) · [Free 3D Modeling Software](https://mint.gg/free-3d-modeling-software) · [Online CAD](https://mint.gg/online-cad) · [STL Editor](https://mint.gg/stl-editor) · [PNG to STL](https://mint.gg/png-to-stl) · [Online 3D Viewer](https://mint.gg/3d-viewer) · [3D File & Model Converter](https://mint.gg/3d-model-converter) · [3D Model Embed Generator](https://mint.gg/3d-model-embed-generator) · [Christmas Ornament Maker](https://mint.gg/christmas-ornament-maker) · [Pet Tag Maker](https://mint.gg/pet-tag-maker).
+Create, inspect, repair, and convert 3D models directly in your browser with no desktop install: [Online 3D Modeler](https://mint.gg/online-3d-modeler) · [Free 3D Modeling Software](https://mint.gg/free-3d-modeling-software) · [Online CAD](https://mint.gg/online-cad) · [Free CAD Software](https://mint.gg/free-cad-software) · [3D Design Software](https://mint.gg/3d-design-software) · [3D Sculpting Online](https://mint.gg/3d-sculpting-online) · [STL Editor](https://mint.gg/stl-editor) · [PNG to STL](https://mint.gg/png-to-stl) · [Online 3D Viewer](https://mint.gg/3d-viewer) · [3D File & Model Converter](https://mint.gg/3d-model-converter) · [3D Model Embed Generator](https://mint.gg/3d-model-embed-generator) · [Christmas Ornament Maker](https://mint.gg/christmas-ornament-maker) · [Pet Tag Maker](https://mint.gg/pet-tag-maker).
 
 ## Generate 3D with the API
 
