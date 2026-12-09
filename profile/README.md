@@ -4,7 +4,7 @@ Create 3D assets with an AI agent.
 
 Mint generates 3D models from text or images (text to 3D, image to 3D), plus worlds, PBR materials, asset packs, animations and audio. Use it in the browser, through the REST API, or with Mint MCP in Claude, ChatGPT, Cursor or Codex.
 
-[Create with Mint](https://mint.gg) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-mint-profile) · [Free transparent 3D PNGs](https://mint.gg/free-3d-models/png?ref=github-mint-profile) · [Connect Mint MCP](https://mint.gg/3d-mcp-server?ref=github-mint-profile) · [Play free 3D browser games](https://play.mint.gg/3d-browser-games?ref=github-mint-profile) · [Explore Three.js examples](https://play.mint.gg/threejs-examples?ref=github-mint-profile) · [AI 3D model generators compared (Dec 2026)](https://mint.gg/best-ai-3d-model-generators)
+[Create with Mint](https://mint.gg) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-mint-profile) · [AI 3D Prompt Library (1,800 Prompts)](https://mint.gg/prompts?ref=github-mint-profile) · [Free transparent 3D PNGs](https://mint.gg/free-3d-models/png?ref=github-mint-profile) · [Connect Mint MCP](https://mint.gg/3d-mcp-server?ref=github-mint-profile) · [Play free 3D browser games](https://play.mint.gg/3d-browser-games?ref=github-mint-profile) · [Explore Three.js examples](https://play.mint.gg/threejs-examples?ref=github-mint-profile) · [AI 3D model generators compared (Dec 2026)](https://mint.gg/best-ai-3d-model-generators)
 
 ## Build with Mint
 
@@ -28,6 +28,13 @@ See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TR
 ## Browser 3D Modeler & Free 3D Tools
 
 Create, inspect, repair, and convert 3D models directly in your browser with no desktop install: [Online 3D Modeler](https://mint.gg/online-3d-modeler) · [Free 3D Modeling Software](https://mint.gg/free-3d-modeling-software) · [Online CAD](https://mint.gg/online-cad) · [Free CAD Software](https://mint.gg/free-cad-software) · [3D Design Software](https://mint.gg/3d-design-software) · [3D Sculpting Online](https://mint.gg/3d-sculpting-online) · [3D Mockup Generator](https://mint.gg/3d-mockup-generator) · [CAD Viewer Online](https://mint.gg/cad-viewer-online) · [3D Model Editor Online](https://mint.gg/3d-model-editor-online) · [3D Print File Maker](https://mint.gg/3d-print-file-maker) · [SVG to 3D](https://mint.gg/svg-to-3d) · [STL Editor](https://mint.gg/stl-editor) · [PNG to STL](https://mint.gg/png-to-stl) · [Online 3D Viewer](https://mint.gg/3d-viewer) · [3D File & Model Converter](https://mint.gg/3d-model-converter) · [3D Model Embed Generator](https://mint.gg/3d-model-embed-generator) · [Christmas Ornament Maker](https://mint.gg/christmas-ornament-maker) · [Pet Tag Maker](https://mint.gg/pet-tag-maker).
+
+## AI 3D Prompt Library & Free Prompt Generator
+
+Copy 1,200 free Basic text-to-3D prompt templates across 200 topics (each linked to a one-click browser build, first Low-tier GLB free with no account) or unlock 600 Premium PBR blueprints with interactive `{MATERIAL}`, `{FINISH}`, `{SCALE}`, and `{ACCENT}` controls and 2nd-pass revision prompts on any paid Mint plan (from $20/mo on Explorer):
+
+- [AI 3D Prompt Library & Free Prompt Generator](https://mint.gg/prompts) · [Text-to-3D Prompt Guide (4-part formula & GLB examples)](https://mint.gg/guides/3d-model-prompt-guide) · [Machine-readable JSON prompt catalog](https://mint.gg/prompts/catalog.json)
+- Popular topic libraries: [Unity indie game assets](https://mint.gg/prompts/unity-indie-game-asset-prompts) · [Blender realistic scene props](https://mint.gg/prompts/blender-photorealistic-prop-prompts) · [D&D hero miniatures (3D printing)](https://mint.gg/prompts/dnd-hero-miniature-prompts) · [Three.js website hero models](https://mint.gg/prompts/threejs-web-hero-3d-prompts) · [Roblox UGC accessories](https://mint.gg/prompts/roblox-ugc-accessory-prompts) · [Unreal Engine 5 props](https://mint.gg/prompts/unreal-engine-5-prop-prompts)
 
 ## Generate 3D with the API
 
