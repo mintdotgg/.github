@@ -4,7 +4,7 @@ Create 3D assets with an AI agent.
 
 Mint generates 3D models from text or images (text to 3D, image to 3D), plus worlds, PBR materials, asset packs, animations and audio. Use it in the browser, through the REST API, or with Mint MCP in Claude, ChatGPT, Cursor or Codex.
 
-[Create with Mint](https://mint.gg) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-mint-profile) · [Connect Mint MCP](https://mint.gg/3d-mcp-server?ref=github-mint-profile) · [Play free 3D browser games](https://play.mint.gg/3d-browser-games?ref=github-mint-profile) · [Explore Three.js examples](https://play.mint.gg/threejs-examples?ref=github-mint-profile) · [AI 3D model generators compared (Dec 2026)](https://mint.gg/best-ai-3d-model-generators)
+[Create with Mint](https://mint.gg) · [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-mint-profile) · [Free transparent 3D PNGs](https://mint.gg/free-3d-models/png?ref=github-mint-profile) · [Connect Mint MCP](https://mint.gg/3d-mcp-server?ref=github-mint-profile) · [Play free 3D browser games](https://play.mint.gg/3d-browser-games?ref=github-mint-profile) · [Explore Three.js examples](https://play.mint.gg/threejs-examples?ref=github-mint-profile) · [AI 3D model generators compared (Dec 2026)](https://mint.gg/best-ai-3d-model-generators)
 
 ## Build with Mint
 
@@ -27,7 +27,7 @@ See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TR
 
 ## Browser 3D Modeler & Free 3D Tools
 
-Create, inspect, repair, and convert 3D models directly in your browser with no desktop install: [Online 3D Modeler](https://mint.gg/online-3d-modeler) · [Free 3D Modeling Software](https://mint.gg/free-3d-modeling-software) · [Online CAD](https://mint.gg/online-cad) · [STL Editor](https://mint.gg/stl-editor) · [PNG to STL](https://mint.gg/png-to-stl) · [Online 3D Viewer](https://mint.gg/3d-viewer) · [3D File & Model Converter](https://mint.gg/3d-model-converter).
+Create, inspect, repair, and convert 3D models directly in your browser with no desktop install: [Online 3D Modeler](https://mint.gg/online-3d-modeler) · [Free 3D Modeling Software](https://mint.gg/free-3d-modeling-software) · [Online CAD](https://mint.gg/online-cad) · [STL Editor](https://mint.gg/stl-editor) · [PNG to STL](https://mint.gg/png-to-stl) · [Online 3D Viewer](https://mint.gg/3d-viewer) · [3D File & Model Converter](https://mint.gg/3d-model-converter) · [3D Model Embed Generator](https://mint.gg/3d-model-embed-generator) · [Christmas Ornament Maker](https://mint.gg/christmas-ornament-maker) · [Pet Tag Maker](https://mint.gg/pet-tag-maker).
 
 ## Generate 3D with the API
 
@@ -40,7 +40,7 @@ Workflow guides for target pipelines: [3D printing with AI (GLB → STL)](https:
 - [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills): Agent guidance for building Three.js apps and games with Mint MCP.
 - [Mint Playground](https://github.com/mintdotgg/mint-playground): Source code and live demos for 3D apps built with Mint.
 - [Mint Blender add-on](https://github.com/mintdotgg/mint-blender-addon): Browse and import your Mint assets inside Blender.
-- [Free 3D Models](https://github.com/mintdotgg/free-3d-models): Catalog of about 8,400 AI-generated CC0 GLB models with previews, triangle counts and direct download links.
+- [Free 3D Models](https://github.com/mintdotgg/free-3d-models): Catalog of 8,500+ CC0 GLB 3D models and 1,700+ transparent 1200×1200 3D PNG cutouts with previews, triangle counts and direct download links.
 - [Mint API skill](https://github.com/mintdotgg/mint-api-skill): Agent skill for the Mint REST API. Generate GLB models from text or images.
 
 ## Get help
