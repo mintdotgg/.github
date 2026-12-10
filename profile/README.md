@@ -23,7 +23,7 @@ Setup guides for `https://mcp.mint.gg/mcp` (full catalog) and `https://mcp.mint.
 
 ## Compare AI 3D model generators
 
-See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TRELLIS and Sloyd on inputs, formats, rigging, pricing and MCP support in [Best AI 3D model generators (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), read the [Meshy vs Tripo vs Rodin vs Hunyuan3D head-to-head](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d), or inspect four measured GLBs of the same subject in [Mint Modeler vs Meshy, Tripo and Rodin](https://mint.gg/compare/mint-vs-meshy-tripo-rodin). Mint also offers [no-subscription one-time Credit Packs from $5](https://mint.gg/packs) (5,000 Credits, never expire), [monthly and Founder Annual plans](https://mint.gg/pricing), and [8,900+ free CC0 3D models](https://mint.gg/free-3d-models) downloadable directly in GLB, FBX, OBJ, STL and USDZ.
+See how Mint Modeler compares against Tripo, Meshy, Hyper3D Rodin, Hunyuan3D, TRELLIS and Sloyd on inputs, formats, rigging, pricing and MCP support in [Best AI 3D model generators (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), read the [Meshy vs Tripo vs Rodin vs Hunyuan3D head-to-head](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d), or inspect four measured GLBs of the same subject in [Mint Modeler vs Meshy, Tripo and Rodin](https://mint.gg/compare/mint-vs-meshy-tripo-rodin). Mint also offers [no-subscription one-time Credit Packs from $5](https://mint.gg/packs) (5,000 Credits, never expire), [monthly and Founder Annual plans](https://mint.gg/pricing), and [8,500+ free CC0 3D models](https://mint.gg/free-3d-models) downloadable directly in GLB, FBX, OBJ, STL and USDZ.
 
 ## Browser 3D Modeler & Free 3D Tools
 
@@ -47,7 +47,7 @@ Workflow guides for target pipelines: [Pricing, Credits & Packs](https://docs.mi
 - [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills): Agent guidance for building Three.js apps and games with Mint MCP.
 - [Mint Playground](https://github.com/mintdotgg/mint-playground): Source code and live demos for 3D apps built with Mint.
 - [Mint Blender add-on](https://github.com/mintdotgg/mint-blender-addon): Browse and import your Mint assets inside Blender.
-- [Free 3D Models](https://github.com/mintdotgg/free-3d-models): Catalog of 8,900+ CC0 3D models (direct GLB, FBX, OBJ+MTL, STL & USDZ downloads) and 5,999+ transparent 1200×1200 3D PNG cutouts with previews, triangle counts and direct download links — browse by [format](https://mint.gg/free-fbx-models), [Blender](https://mint.gg/free-3d-models-for-blender), [Unity](https://mint.gg/free-3d-models-for-unity), [Unreal](https://mint.gg/free-3d-models-for-unreal-engine), or [3D printing](https://mint.gg/free-stl-models).
+- [Free 3D Models](https://github.com/mintdotgg/free-3d-models): Catalog of 8,500+ CC0 3D models (direct GLB, FBX, OBJ+MTL, STL & USDZ downloads) and 5,999+ transparent 1200×1200 3D PNG cutouts with previews, triangle counts and direct download links — browse by [format](https://mint.gg/free-fbx-models), [Blender](https://mint.gg/free-3d-models-for-blender), [Unity](https://mint.gg/free-3d-models-for-unity), [Unreal](https://mint.gg/free-3d-models-for-unreal-engine), or [3D printing](https://mint.gg/free-stl-models).
 - [Mint API skill](https://github.com/mintdotgg/mint-api-skill): Agent skill for the Mint REST API. Generate GLB models from text or images.
 
 ## Get help
