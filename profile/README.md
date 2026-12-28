@@ -8,7 +8,24 @@ Mint generates 3D models from text or images (text to 3D, image to 3D), plus wor
 
 ## Build with Mint
 
-Install Mint MCP and Mint Three.js Skills in Codex:
+### Find an existing model in Codex
+
+The free library connector searches a subset of Mint’s CC0 catalog. It needs no Mint account, API key, or Credits. Add it from your terminal with the Codex CLI.
+
+```sh
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
+codex mcp list
+```
+
+Once `mint-library` appears, try this in a new Codex session.
+
+> Find a low-poly pine tree for my scene using Mint’s free library. Show the triangle count, preview and GLB link. Tell me if the result is only a related model.
+
+The connector provides `search_free_3d_models` for lookup and `show_free_3d_model` for previewing a returned slug.
+
+### Generate a custom model in Codex
+
+Custom generation requires a Mint account and paid Credits. To build a Three.js project with generated assets, install Mint MCP and Mint Three.js Skills together.
 
 ```sh
 codex mcp add mint --url https://mcp.mint.gg/mcp
