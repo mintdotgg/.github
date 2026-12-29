@@ -21,7 +21,7 @@ Once `mint-library` appears, try this in a new Codex session.
 
 > Find a low-poly pine tree for my scene using Mint’s free library. Show the triangle count, preview and GLB link. Tell me if the result is only a related model.
 
-The connector provides `search_free_3d_models` for lookup and `show_free_3d_model` for previewing a returned slug.
+The connector provides `search_free_3d_models` for lookup and `show_free_3d_model` for previewing a returned slug. Using Claude? [Add Mint Free 3D Models to Claude in 1 click](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) (no Mint account). On `https://mcp.mint.gg/mcp`, `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` (parametric GLB/STL parts) all cost 0 Credits.
 
 ### Generate a custom model in Codex
 
