@@ -8,7 +8,7 @@ Mint generates 3D models from text or images (text to 3D, image to 3D), plus wor
 
 ## Build with Mint
 
-### One-click Mint MCP installs (Claude & Cursor)
+### Quick Mint MCP setup (Claude & Cursor)
 
 - **Full Mint MCP (`https://mcp.mint.gg/mcp`)** — generate, edit, animate & download custom 3D models, materials, worlds, and audio (OAuth; free library + parametric tools use 0 Credits; AI generation uses paid Credits, Credit Packs from [$5](https://mint.gg/packs?ref=github-mint-profile), plans [$20/mo or less](https://mint.gg/pricing?ref=github-mint-profile), save 25% yearly): [Add Mint to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp) · [Add Mint to Cursor](https://cursor.com/link/mcp/install?name=mint&config=eyJ1cmwiOiJodHRwczovL21jcC5taW50LmdnL21jcCJ9)
 - **Free 3D Models MCP (`https://mcp.mint.gg/mcp/library`, no account)** — search & preview CC0 GLB models: [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) · [Add to Cursor](https://cursor.com/link/mcp/install?name=mint-library&config=eyJ1cmwiOiJodHRwczovL21jcC5taW50LmdnL21jcC9saWJyYXJ5In0%3D)
